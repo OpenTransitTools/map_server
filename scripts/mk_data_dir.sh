@@ -18,9 +18,6 @@ poetry run generate-geoserver-config
 poetry run generate-geoserver-aerial-config -workspace aerials
 poetry run generate-geoserver-aerial-config -workspace aerials_rtp
 
-# generate additional gs layers based on .shp files
-$DIR/shps_to_layers.sh
-
 # more info ... tell us how many new files were created from above
 ac=`find ${GS_DATA_DIR} | wc -l`
 if [ $ac -gt $bc ]; then
